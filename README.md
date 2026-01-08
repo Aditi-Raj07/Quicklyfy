@@ -1,13 +1,6 @@
 # 🚀 Quicklyfy
 
 Quicklyfy is a simple and user-friendly web application that allows users to **convert any link into a QR code instantly** using **HTML, CSS, and JavaScript**.
-
----
-
-
-
-
-
 ---
 
 ## ✨ Features
