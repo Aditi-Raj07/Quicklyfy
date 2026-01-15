@@ -19,15 +19,4 @@ Quicklyfy is a simple and user-friendly web application that allows users to **c
 - **CSS** – Styling and layout  
 - **JavaScript** – QR code generation logic  
 
----
 
-## 📂 Project Structure
-
-```text
-Quicklyfy/
-├── index.html
-├── style.css
-├── script.js
-├── assets/
-│   └── scan-demo.gif
-└── README.md
